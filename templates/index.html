@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IMDB Top 250</title>
+</head>
+<body>
+    <h1>IMDB Top 250 Movies</h1>
+
+    <ul>
+    {% for movie in movies %}
+        <li>{{ movie.title }} - {{ movie.year }} - ⭐ {{ movie.rating }}</li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
